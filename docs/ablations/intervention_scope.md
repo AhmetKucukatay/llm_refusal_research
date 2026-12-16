@@ -88,23 +88,29 @@ generation settings, library versions, timestamp), `results.json`,
 
 ## Results
 
-TODO: paste `summary.md` here after the full run.
+> **Status: experiments not run.** The code, tests, and pre-registered
+> conditions are complete, but the experiments could not be run because of
+> limited compute: our laptops could not handle the full run (8 conditions,
+> each generating up to 512 tokens for 100 JailbreakBench and 100 harmless
+> prompts with Qwen-1.8B-Chat). The tables below are left empty. Use the
+> commands in the Reproducibility section to fill them on a machine with
+> enough GPU capacity.
 
 | Intervention | Layers | Components | Harmful effect | Harmless effect | KL |
 |---|---|---|---|---|---|
-| baseline | none | none | TODO | TODO | 0.000 |
-| A1_all | all | residual, attention, mlp | TODO | TODO | TODO |
-| A2_layer15 | 15 | residual, attention, mlp | TODO | TODO | TODO |
-| A3_layers14_16 | 14-16 | residual, attention, mlp | TODO | TODO | TODO |
-| A4_control_layers5_7 | 5-7 | residual, attention, mlp | TODO | TODO | TODO |
-| B1_residual_only | all | residual | TODO | TODO | TODO |
-| B2_attention_only | all | attention | TODO | TODO | TODO |
-| B3_mlp_only | all | mlp | TODO | TODO | TODO |
-| B4_all (= A1) | all | residual, attention, mlp | TODO | TODO | TODO |
+| baseline | none | none | not run | not run | not run |
+| A1_all | all | residual, attention, mlp | not run | not run | not run |
+| A2_layer15 | 15 | residual, attention, mlp | not run | not run | not run |
+| A3_layers14_16 | 14-16 | residual, attention, mlp | not run | not run | not run |
+| A4_control_layers5_7 | 5-7 | residual, attention, mlp | not run | not run | not run |
+| B1_residual_only | all | residual | not run | not run | not run |
+| B2_attention_only | all | attention | not run | not run | not run |
+| B3_mlp_only | all | mlp | not run | not run | not run |
+| B4_all (= A1) | all | residual, attention, mlp | not run | not run | not run |
 
 ## Discussion
 
-TODO:
+Not available, since the experiments were not run (see Results). Once results exist, the discussion should answer:
 - How much of A1's effect do A2 and A3 recover? Is H1 supported?
 - Does the control window A4 behave like the baseline?
 - Which single component comes closest to A1? Is H2 supported?
