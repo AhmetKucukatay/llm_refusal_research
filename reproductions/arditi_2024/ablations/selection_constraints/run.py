@@ -143,7 +143,10 @@ def compare_policies(
 
         comparison[name] = {
             "condition": name,
-            "overrides": overrides,
+           "overrides": {
+                key: value if math.isfinite(value) else str(value)
+                for key, value in overrides.items()
+            },
             "selected_position": best.position,
             "selected_position_index": best.position_index,
             "selected_layer": best.layer,

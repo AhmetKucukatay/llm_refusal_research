@@ -7,7 +7,6 @@ summary table described in the project guide. Run from the repository root::
 """
 
 import json
-from pathlib import Path
 
 from reproductions.arditi_2024.ablations.selection_constraints.run import (
     OUTPUT_DIR,

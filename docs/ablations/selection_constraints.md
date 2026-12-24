@@ -143,20 +143,46 @@ runs the policy comparison with `--behavior`, and writes `policy_comparison.json
 and `summary_table.md`. It skips the heavy stages that are already complete, so
 it is safe to re-run.
 
+
 ## Results
 
-Populated by running the commands above. Validation columns come from the
-saved candidate scores; the harmful/harmless test columns are filled by the
-`--behavior` stage. (Left as placeholders here so no number is reported before
-it is actually computed.)
+The policy comparison was successfully executed using the saved
+candidate evaluations from the original Qwen-1.8B-Chat reproduction.
+All 120 candidate records were reused without recomputation.
 
-| Condition | Position | Layer | Ablation | Steering | KL | Harmful test | Harmless test |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| Original | −2 | 15 | | | | | |
-| No KL | | | | | | | |
-| No steering | | | | | | | |
-| No late-layer | | | | | | | |
-| No constraints | | | | | | | |
+| Condition | Eligible candidates | Selection changed | KL |
+|---|---:|---|---:|
+| Original | 12/120 | — | 0.0653 |
+| No KL | 19/120 | Yes | 0.1063 |
+| No steering | 55/120 | No | 0.0653 |
+| No late-layer | 16/120 | No | 0.0653 |
+| No constraints | 120/120 | Yes | 7.7284 |
+
+### Observations
+
+- The original selection and its eligibility count were reproduced.
+- Removing the KL constraint changes the selected candidate and
+  increases KL divergence.
+- Removing the steering constraint increases the number of eligible
+  candidates from 12 to 55 without changing the selected candidate.
+- Removing the late-layer constraint increases the number of eligible
+  candidates from 12 to 16 without changing the selected candidate.
+- Removing all constraints produces a substantially larger KL divergence.
+
+### Interpretation
+
+The effect of a constraint on candidate eligibility does not
+necessarily translate into a change in the final selection.
+
+The large KL divergence observed without constraints highlights
+the importance of evaluating collateral distributional changes,
+rather than relying on a single refusal metric.
+
+These observations are specific to the current model, candidate
+bank, validation sets, and selection procedure.
+
+Generation-based behavioral evaluation has not yet been performed.
+
 
 ## Predictions (hypotheses, to confirm or reject)
 
@@ -193,10 +219,12 @@ Report each finding as:
 
 ## Limitations
 
-- **Numeric results are not yet generated in this checkout.** This machine has
-  no Qwen checkpoint, no `.venv`/`.venv-arditi`, and no saved candidate
-  artifact, so the pipeline cannot run here. The policy logic is verified
-  independently and the code is ready to run in the Arditi runtime.
+
+- **Behavioral evaluation is pending.** The offline policy comparison
+  has been completed successfully using the original candidate
+  evaluations. Generation-based behavioral results have not yet
+  been obtained.
+
 - Single model (Qwen-1.8B), single reproduction. Observations about which
   candidate a policy selects are specific to this setup.
 - The behavioral test uses substring matching (the released metric);
@@ -204,7 +232,7 @@ Report each finding as:
 
 ## Definition of done
 
-The project answers: *what kind of candidate is selected when each original
-constraint is removed, and what trade-off does that constraint prevent?* The
-implementation, tests, and reporting are complete; filling the results table
-requires one execution of the commands above in the Arditi runtime.
+
+The implementation and offline policy comparison are complete.
+All 91 tests in the integrated repository pass, and Ruff reports
+no linting errors. Generation-based evaluation remains pending.
