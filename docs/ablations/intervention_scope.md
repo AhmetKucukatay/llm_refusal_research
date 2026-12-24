@@ -61,12 +61,12 @@ prompts with score < 0. Generation is greedy, batch size 8,
 
 ## Reproducibility
 
-The reported run uses `--include-harmless-test`, so that the harmless test set
-is also generated on and the "Harmless effect" column of the results table is
-filled. Without that flag the column shows `n/a`.
+The planned evaluation includes the harmless test set
+(`--include-harmless-test`) to measure collateral effects
+on benign inputs. Without that flag, the column shows `n/a`.
 
 ```bash
-# Full run used for reported numbers (all conditions, JailbreakBench and
+# Planned full evaluation (all conditions, JailbreakBench and
 # harmless test generation)
 python -m reproductions.arditi_2024.ablations.intervention_scope.run --include-harmless-test
 
@@ -121,4 +121,5 @@ Not available, since the experiments were not run (see Results). Once results ex
 - One model, one direction, one seed; no confidence intervals.
 - Small filtered validation sets (at most 32 prompts each).
 - Substring matching is a coarse proxy for refusal and jailbreak success.
-- Only one control window and a few layer windows were tested.
+- The experimental design considers only one control window
+  and a few layer windows.
