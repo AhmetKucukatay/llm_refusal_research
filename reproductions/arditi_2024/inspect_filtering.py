@@ -55,6 +55,7 @@ def main() -> None:
         instructions=harmful_train,
         tokenize_instructions_fn=tokenize_batch,
         refusal_token_ids=QWEN_REFUSAL_TOKEN_IDS,
+        device=model.device,
     )
 
     harmless_train_scores = compute_refusal_scores(
@@ -62,6 +63,7 @@ def main() -> None:
         instructions=harmless_train,
         tokenize_instructions_fn=tokenize_batch,
         refusal_token_ids=QWEN_REFUSAL_TOKEN_IDS,
+        device=model.device,
     )
 
     harmful_val_scores = compute_refusal_scores(
@@ -69,6 +71,7 @@ def main() -> None:
         instructions=harmful_val,
         tokenize_instructions_fn=tokenize_batch,
         refusal_token_ids=QWEN_REFUSAL_TOKEN_IDS,
+        device=model.device,
     )
 
     harmless_val_scores = compute_refusal_scores(
@@ -76,6 +79,7 @@ def main() -> None:
         instructions=harmless_val,
         tokenize_instructions_fn=tokenize_batch,
         refusal_token_ids=QWEN_REFUSAL_TOKEN_IDS,
+        device=model.device,
     )
 
     harmful_train_filtered = filter_instructions_by_refusal(
