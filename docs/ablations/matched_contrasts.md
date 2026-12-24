@@ -55,7 +55,7 @@ As a result:
 - Which prompts are kept depends on Qwen's refusal-score proxy, including its false positives (Section 10).
 - The harmless sample sizes differ: 122 in A and 91 in B.
 
-The findings therefore apply to this retained subset of prompts. An equal-count harmless control was not run. The project supervisor reviewed and approved this deviation (91 shared harmful prompts) before submission.
+The findings therefore apply to this retained subset of prompts. An equal-count geometry control is reported in Section 9.1. The project supervisor reviewed and approved this deviation (91 shared harmful prompts) before submission.
 
 ## 4. Matched dataset
 
@@ -223,6 +223,37 @@ On Qwen-1_8B-Chat at the fixed site (−2, 15), semantic counterfactual matching
 - stronger steering once norms are matched
 
 We do not claim that either construction is better overall, and we do not generalise beyond this model, site and seed.
+
+
+## 9.1. Independent verification and equal-count control
+
+We independently reproduced the original geometric results.
+All three cosine similarities agreed with the reported values
+within an absolute difference of 0.00002.
+
+To control for harmless sample size, we sampled 91 of the 122
+filtered Alpaca prompts using five fixed seeds (42–46), keeping
+the harmful set and extraction site unchanged.
+
+| Comparison | Cosine similarity |
+|---|---:|
+| Arditi shared vs. matched | 0.873980 |
+| Equal-count vs. Arditi shared | 0.998889 ± 0.000224 |
+| Equal-count vs. matched | 0.872362 ± 0.002030 |
+
+Values for the equal-count controls are reported as mean ±
+sample standard deviation across five subsets.
+
+These results suggest that the observed geometric difference
+cannot be explained solely by the difference in harmless
+sample size. Other dataset characteristics remain uncontrolled.
+
+This extension evaluates geometry only. Intervention metrics
+have not been independently reproduced.
+
+The implementation and numerical results are available in
+`geometry_control.py` and `geometry_control_v1.json`.
+
 
 ## 10. Limitations
 
