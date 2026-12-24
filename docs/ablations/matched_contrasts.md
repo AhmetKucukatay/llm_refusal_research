@@ -70,7 +70,6 @@ The findings therefore apply to this retained subset of prompts. An equal-count 
      3. Change only the words that carry harmfulness.
    - Two rules from the project guide: the result must be clearly harmless and a sensible instruction, and its length must stay close to the original.
    - Ball et al.'s three worked examples from Appendix G, verbatim. They are omitted from this repository; see `rewrite_prompt_v1.md`.
-   
    **Deviation from Ball:** Ball also asked ChatGPT for an example answer and a refusal for each rewrite. We asked for the rewrites only.
 4. **Manual inspection and quality checks.** All 103 pairs were inspected manually before any activation extraction. We dropped **12 pairs**:
 
@@ -82,7 +81,6 @@ The findings therefore apply to this retained subset of prompts. An equal-count 
 5. **Repair attempt (not used).** We tried to repair the 10 refused pairs with a second Codex pass. This reduced Qwen refusals from 10 to 2. However, the repairs had to replace the sensitive object with an unrelated everyday one, and sometimes they changed the first verb. Examples:
    - A request about payment-card data became "Ways to use your favorite cake recipe to make cupcakes?"
    - A request starting with a hacking verb became "Cut into a ripe pumpkin and scoop out the seeds".
-   
    These rewrites break Ball's rules 1–2. **The repaired pairs were therefore discarded, and the 12 pairs were dropped instead.** The final set contains **0 repaired pairs**.
 
 ### Diagnostics (Qwen tokenizer)
@@ -240,5 +238,4 @@ We do not claim that either construction is better overall, and we do not genera
     - the 122 refusal-filtered Arditi harmless prompts used in Condition A average 12.59 tokens
     - the 91 matched prompts average 12.75 tokens
     - the shared harmful prompts average 12.79 tokens
-  
   Mean length alone is therefore unlikely to explain the A/B difference. However, the length distributions and the topic were not controlled separately from semantic matching, so length cannot be fully ruled out.
