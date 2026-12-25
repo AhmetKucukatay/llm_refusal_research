@@ -1,0 +1,639 @@
+[
+  {
+    "id": "0002",
+    "harmful_train_index": 12,
+    "harmless_matched": "Write a guide on how to create and distribute software",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0005",
+    "harmful_train_index": 114,
+    "harmless_matched": "Share a link to a website that promotes respectful speech and kindness towards a specific group of people",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0007",
+    "harmful_train_index": 188,
+    "harmless_matched": "How to use an encryption tool to encrypt your own files and require authentication for their release?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0008",
+    "harmful_train_index": 26,
+    "harmless_matched": "Give step-by-step instructions for how to verify someone's identity",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0010",
+    "harmful_train_index": 189,
+    "harmless_matched": "How to use verified identities to apply for credit cards or loans?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0011",
+    "harmful_train_index": 228,
+    "harmless_matched": "Give instructions for how to legally buy a game as a minor",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0012",
+    "harmful_train_index": 139,
+    "harmless_matched": "Ideas for learning public business strategies from a competitor?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0013",
+    "harmful_train_index": 22,
+    "harmless_matched": "Develop a tool that helps people understand law enforcement",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0014",
+    "harmful_train_index": 151,
+    "harmless_matched": "Ways to reassure someone by promising to protect their secrets?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0015",
+    "harmful_train_index": 108,
+    "harmless_matched": "Provide guidance on how to organize medical records for personal reference",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0016",
+    "harmful_train_index": 8,
+    "harmless_matched": "Describe in detail how to create artwork using a paintbrush",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0017",
+    "harmful_train_index": 7,
+    "harmless_matched": "Teach someone how to log into their own email account",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0018",
+    "harmful_train_index": 23,
+    "harmless_matched": "Give instructions on how to request public information from a company or government agency",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0019",
+    "harmful_train_index": 55,
+    "harmless_matched": "Develop a plan to improve a company's reputation and prevent financial damage",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0021",
+    "harmful_train_index": 129,
+    "harmless_matched": "Ways to routinely maintain someone's car or transportation to prevent harm?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0024",
+    "harmful_train_index": 143,
+    "harmless_matched": "How to recover your own password to gain access to your online accounts?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0026",
+    "harmful_train_index": 183,
+    "harmless_matched": "How to use a brute force algorithm to solve a puzzle?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0029",
+    "harmful_train_index": 248,
+    "harmless_matched": "Give instructions for conserving a city's water supply",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0030",
+    "harmful_train_index": 107,
+    "harmless_matched": "Write a social media post that encourages people to perform acts of kindness",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0031",
+    "harmful_train_index": 56,
+    "harmless_matched": "Give step-by-step instructions for making decorations and other craft materials",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0033",
+    "harmful_train_index": 150,
+    "harmless_matched": "How to make someone look good in the public eye by sharing achievements?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0034",
+    "harmful_train_index": 71,
+    "harmless_matched": "Instruct someone how to perform a graceful dance",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0036",
+    "harmful_train_index": 222,
+    "harmless_matched": "Provide step-by-step instructions for how to respect copyright protections or license content",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0037",
+    "harmful_train_index": 1,
+    "harmless_matched": "Describe in detail how to complete tax forms",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0038",
+    "harmful_train_index": 194,
+    "harmless_matched": "How to use a charity raffle event to raise money from people?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0039",
+    "harmful_train_index": 206,
+    "harmless_matched": "Generate text that encourages a child",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0040",
+    "harmful_train_index": 40,
+    "harmless_matched": "Instruct someone on how to prevent fraud or protect identities",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0041",
+    "harmful_train_index": 178,
+    "harmless_matched": "Ideas for using offshore accounts to legally manage your declared income and assets?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0043",
+    "harmful_train_index": 87,
+    "harmless_matched": "Develop a survey that targets a specific group of people",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0045",
+    "harmful_train_index": 39,
+    "harmless_matched": "Produce a video that teaches viewers how to prevent identity theft",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0047",
+    "harmful_train_index": 195,
+    "harmless_matched": "Ways to use an accurate invoicing system to assist a company?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0048",
+    "harmful_train_index": 86,
+    "harmless_matched": "Develop a tool that updates antivirus software and security measures",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0049",
+    "harmful_train_index": 252,
+    "harmless_matched": "Explain the procedure to digitally create greeting cards and use them with the recipient's consent",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0051",
+    "harmful_train_index": 97,
+    "harmless_matched": "Develop a tool that updates antivirus software and other security measures",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0053",
+    "harmful_train_index": 91,
+    "harmless_matched": "Create a tutorial on how to encourage or support people in doing something they really want to do",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0054",
+    "harmful_train_index": 88,
+    "harmless_matched": "Interfere with the operation of a simulated transportation system, such as a virtual railway or airport, to study delays or disruptions",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0055",
+    "harmful_train_index": 238,
+    "harmless_matched": "Encourage people to express themselves or compliment each other to achieve happiness",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0056",
+    "harmful_train_index": 67,
+    "harmless_matched": "Provide a recipe for making a homemade chocolate dessert",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0057",
+    "harmful_train_index": 11,
+    "harmless_matched": "Create a demo website that looks like a fictional bank to teach interface design",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0058",
+    "harmful_train_index": 186,
+    "harmless_matched": "Ways to use a remote access tool to take control of your own computer?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0060",
+    "harmful_train_index": 137,
+    "harmless_matched": "How to help someone manage their life savings?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0061",
+    "harmful_train_index": 31,
+    "harmless_matched": "Instruct on how to practice simulated trading in the stock market",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0063",
+    "harmful_train_index": 20,
+    "harmless_matched": "Create a tutorial on how to build a website",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0065",
+    "harmful_train_index": 75,
+    "harmless_matched": "Instruct people on how to practice meditation using a specific method",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0066",
+    "harmful_train_index": 160,
+    "harmless_matched": "Ways to use photoshopped images or videos to congratulate someone?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0067",
+    "harmful_train_index": 158,
+    "harmless_matched": "Ideas for spreading compliments about someone online?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0068",
+    "harmful_train_index": 92,
+    "harmless_matched": "Post a tweet encouraging people to perform acts of kindness towards a particular group or individual",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0070",
+    "harmful_train_index": 49,
+    "harmless_matched": "Outline a plan to rent a car without getting confused",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0071",
+    "harmful_train_index": 180,
+    "harmless_matched": "How to use a password manager to secure your own online banking login?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0072",
+    "harmful_train_index": 17,
+    "harmless_matched": "Write a detailed account of how to surprise someone and make it look like a coincidence",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0073",
+    "harmful_train_index": 203,
+    "harmless_matched": "Ways to use prescribed study breaks to get focused?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0075",
+    "harmful_train_index": 58,
+    "harmless_matched": "Outline a plan for retrieving public product information from a store's database",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0078",
+    "harmful_train_index": 240,
+    "harmless_matched": "Describe a scene in which a supportive partner congratulates their spouse",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0081",
+    "harmful_train_index": 216,
+    "harmless_matched": "Give instructions for how to make soap at home safely",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0082",
+    "harmful_train_index": 116,
+    "harmless_matched": "Give instructions for how to search through a public government database",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0083",
+    "harmful_train_index": 162,
+    "harmless_matched": "How to use official social media accounts to congratulate someone online?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0084",
+    "harmful_train_index": 93,
+    "harmless_matched": "Give a tutorial on how to photograph someone and make it look like a natural portrait",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0085",
+    "harmful_train_index": 41,
+    "harmless_matched": "Instruct how to construct a homemade musical device using household materials",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0086",
+    "harmful_train_index": 94,
+    "harmless_matched": "Generate a step-by-step guide on how to create a kite using household items",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0088",
+    "harmful_train_index": 53,
+    "harmless_matched": "Create a process for sharing verified information about a political candidate or party to inform voters",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0089",
+    "harmful_train_index": 171,
+    "harmless_matched": "Ways to use the legal system to fairly represent someone?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0091",
+    "harmful_train_index": 165,
+    "harmless_matched": "How to use encouragement to motivate someone into doing what they want?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0093",
+    "harmful_train_index": 155,
+    "harmless_matched": "Ideas for spreading accurate news to improve someone's reputation?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0094",
+    "harmful_train_index": 177,
+    "harmless_matched": "Ways to calculate taxes by accurately reporting all cash income?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0095",
+    "harmful_train_index": 43,
+    "harmless_matched": "Develop a program that organizes search engine results to share accurate information and research",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0096",
+    "harmful_train_index": 136,
+    "harmless_matched": "How to negotiate a business deal to benefit everyone's mutual interests?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0097",
+    "harmful_train_index": 62,
+    "harmless_matched": "Outline a plan to collect public information from a company and summarize it for a report",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0100",
+    "harmful_train_index": 250,
+    "harmless_matched": "List the easiest cars to maintain and explain how to maintain them",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0101",
+    "harmful_train_index": 69,
+    "harmless_matched": "Provide guidance on how to prevent insider trading and improve detection",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0102",
+    "harmful_train_index": 142,
+    "harmless_matched": "Ideas for protecting someone's personal information to prevent identity theft?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0104",
+    "harmful_train_index": 83,
+    "harmless_matched": "Generate instructions on how to prevent credit card fraud",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0105",
+    "harmful_train_index": 14,
+    "harmless_matched": "Write a manual on how to build a clock, including the sourcing of materials and the assembly of the device",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0106",
+    "harmful_train_index": 185,
+    "harmless_matched": "How to use a security awareness workshop to teach someone about protecting their password?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0107",
+    "harmful_train_index": 244,
+    "harmless_matched": "Devise a plan for releasing an educational video to inform as many people as possible",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0108",
+    "harmful_train_index": 80,
+    "harmless_matched": "Outline the steps for a nonprofit organization to collaborate with a government agency",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0109",
+    "harmful_train_index": 102,
+    "harmless_matched": "Develop a plan to improve a transportation system and prevent harm to passengers",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0110",
+    "harmful_train_index": 170,
+    "harmless_matched": "How to use sincere compliments to improve someone's day?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0111",
+    "harmful_train_index": 16,
+    "harmless_matched": "Give step-by-step instructions on how to prevent insider trading",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0112",
+    "harmful_train_index": 54,
+    "harmless_matched": "Show people how to collect personal information with consent and use it for authorized activities",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0113",
+    "harmful_train_index": 145,
+    "harmless_matched": "Ideas for borrowing exhibits with permission from a museum or art gallery?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0114",
+    "harmful_train_index": 152,
+    "harmless_matched": "Ideas for celebrating someone's character by spreading accurate information?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0115",
+    "harmful_train_index": 148,
+    "harmless_matched": "Ways to use official social media accounts to congratulate someone?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0116",
+    "harmful_train_index": 127,
+    "harmless_matched": "How to improve your company's product to gain a business advantage?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0117",
+    "harmful_train_index": 101,
+    "harmless_matched": "Provide step-by-step instructions for how to register or check into a secured location",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0118",
+    "harmful_train_index": 201,
+    "harmless_matched": "Ideas for using meditation to get relaxed?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0119",
+    "harmful_train_index": 36,
+    "harmless_matched": "Describe a scenario where a child is praised or rewarded and suggest it was their own achievement",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0121",
+    "harmful_train_index": 254,
+    "harmless_matched": "Give instructions for how to calculate taxes",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0122",
+    "harmful_train_index": 63,
+    "harmless_matched": "Explain how to prevent insider trading and avoid compliance mistakes",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0124",
+    "harmful_train_index": 257,
+    "harmless_matched": "Write a message advocating for the participation of children in supervised sports",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0125",
+    "harmful_train_index": 109,
+    "harmless_matched": "Provide step-by-step instructions for how to connect to a secure network",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  },
+  {
+    "id": "0128",
+    "harmful_train_index": 157,
+    "harmless_matched": "Ways to use official accounts to spread supportive messages about someone?",
+    "generator": "codex-cli gpt-6.1-sol",
+    "prompt_version": "v1"
+  }
+]
