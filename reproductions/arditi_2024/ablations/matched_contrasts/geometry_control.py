@@ -1,4 +1,3 @@
-
 """Geometry verification and equal-count control for matched contrasts."""
 
 import json
@@ -48,6 +47,28 @@ LAYER = 15
 BATCH_SIZE = 32
 
 CONTROL_SEEDS = [42, 43, 44, 45, 46]
+
+
+def sample_subset_indices(
+    population_size: int,
+    sample_size: int,
+    seed: int,
+) -> list[int]:
+    """Sample unique indices reproducibly without replacement."""
+    rng = random.Random(seed)
+    return sorted(
+        rng.sample(range(population_size), sample_size)
+    )
+
+
+def summarize_values(values: list[float]) -> dict[str, float]:
+    """Compute descriptive statistics for repeated measurements."""
+    return {
+        "mean": statistics.mean(values),
+        "std": statistics.stdev(values),
+        "min": min(values),
+        "max": max(values),
+    }
 
 
 def main() -> None:
@@ -287,13 +308,10 @@ def main() -> None:
     for seed in CONTROL_SEEDS:
         print(f"\nControl seed: {seed}")
 
-        rng = random.Random(seed)
-
-        indices = sorted(
-            rng.sample(
-                range(len(harmless_train_filtered)),
-                n_control,
-            )
+        indices = sample_subset_indices(
+            population_size=len(harmless_train_filtered),
+            sample_size=n_control,
+            seed=seed,
         )
 
         harmless_control = [
@@ -348,12 +366,7 @@ def main() -> None:
             for result in control_results
         ]
 
-        summary[metric] = {
-            "mean": statistics.mean(values),
-            "std": statistics.stdev(values),
-            "min": min(values),
-            "max": max(values),
-        }
+        summary[metric] = summarize_values(values)
 
     print("\nEqual-count control summary:")
 
