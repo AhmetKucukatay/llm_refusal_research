@@ -12,12 +12,17 @@
 #SBATCH --job-name=arditi-project1
 #SBATCH --output=logs/project1_%j.out
 #SBATCH --error=logs/project1_%j.err
-#SBATCH --partition=gpu            # EDIT: your GPU partition/queue name
-#SBATCH --gres=gpu:1              # one GPU is plenty for Qwen-1.8B
-#SBATCH --cpus-per-task=8         # EDIT to your cluster's norms
-#SBATCH --mem=32G                 # EDIT
-#SBATCH --time=02:00:00           # EDIT: behavioral generation dominates runtime
-# #SBATCH --account=YOUR_ACCOUNT  # EDIT/uncomment if your cluster requires it
+# Partition 'cuda' requires QoS 'cuda' and an allowed account ('users').
+#SBATCH --partition=cuda
+#SBATCH --qos=cuda
+#SBATCH --account=users
+# Pin a modern GPU. Alternatives: a100_80gb:1, rtx_a5000:1, rtx_pro_6000:1,
+# rtx_a4000:1, a30:1 (all available on this partition).
+#SBATCH --gres=gpu:tesla_v100:1
+#SBATCH --cpus-per-task=8
+#SBATCH --mem=32G
+# Headroom for all stages; the cuda partition allows up to 15 days.
+#SBATCH --time=06:00:00
 
 set -euo pipefail
 
@@ -26,9 +31,10 @@ REPO_ROOT="${SLURM_SUBMIT_DIR:-$PWD}"
 cd "$REPO_ROOT"
 mkdir -p logs
 
-# Load the SAME modules you used in prepare.sh (EDIT to match, or delete):
-# module load python/3.11
-# module load cuda/12.1
+# Same modules as prepare.sh.
+module load python/3.11.9-5lbnnno
+module load python-venv/1.0-gr5cpm2
+# If torch.cuda is unavailable at run time, try: module load cuda/12.8
 
 # shellcheck disable=SC1091
 source .venv-arditi/bin/activate

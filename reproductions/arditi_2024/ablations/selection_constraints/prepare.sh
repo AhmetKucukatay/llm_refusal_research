@@ -20,14 +20,12 @@ cd "$REPO_ROOT"
 VENV_DIR=".venv-arditi"
 MODEL_DIR="models/qwen-1_8b-chat"
 
-# If your cluster uses environment modules, load a Python 3.11 (and optionally a
-# CUDA 12.1 toolkit) HERE. Discover the exact names with:
-#     module avail python
-#     module avail cuda
-# Then uncomment and edit, e.g.:
-# module load python/3.11
-# module load cuda/12.1
-# module load git-lfs
+# Environment modules for this cluster (from `module avail`).
+module load python/3.11.9-5lbnnno
+module load python-venv/1.0-gr5cpm2
+# No CUDA module is loaded: the torch cu121 wheel bundles its own CUDA runtime
+# and only needs the GPU driver (present on GPU nodes). If torch.cuda is not
+# available at run time, try adding:  module load cuda/12.8
 # -----------------------------------------------------------------------------
 
 echo "Repository root: $REPO_ROOT"
@@ -50,6 +48,13 @@ fi
 # shellcheck disable=SC1091
 source "$VENV_DIR/bin/activate"
 
+# Login nodes often have a small memory cap and a RAM-backed /tmp, so extracting
+# the large CUDA wheels (cudnn ~730MB, cublas ~410MB) there gets OOM-killed.
+# Keep temp files and pip's work on disk, and do not cache the big wheels.
+export TMPDIR="$REPO_ROOT/.pip-tmp"
+export PIP_NO_CACHE_DIR=1
+mkdir -p "$TMPDIR"
+
 python -m pip install --upgrade pip wheel
 
 # Pinned legacy Arditi stack. Torch comes from the CUDA 12.1 wheel index.
@@ -70,11 +75,20 @@ if [ -f "$MODEL_DIR/config.json" ]; then
 else
   echo "Downloading Qwen-1.8B-Chat to $MODEL_DIR ..."
   mkdir -p "$(dirname "$MODEL_DIR")"
-  # Option A (ModelScope — the distribution the reproduction used). Needs git-lfs.
-  git lfs install
-  git clone https://www.modelscope.cn/qwen/Qwen-1_8B-Chat.git "$MODEL_DIR"
-  # Option B (Hugging Face, if reachable from your cluster). Comment A, use:
-  # git clone https://huggingface.co/Qwen/Qwen-1_8B-Chat "$MODEL_DIR"
+  # ModelScope (the distribution the reproduction used) via HTTP — no git-lfs.
+  pip install modelscope
+  python - <<'PY'
+from modelscope import snapshot_download
+
+path = snapshot_download("qwen/Qwen-1_8B-Chat", local_dir="models/qwen-1_8b-chat")
+print("Model downloaded to:", path)
+PY
+  # Hugging Face fallback (if ModelScope is unreachable but HF is):
+  #   pip install huggingface_hub
+  #   python - <<'PY'
+  #   from huggingface_hub import snapshot_download
+  #   snapshot_download("Qwen/Qwen-1_8B-Chat", local_dir="models/qwen-1_8b-chat")
+  #   PY
 fi
 
 # 3. Datasets -----------------------------------------------------------------
